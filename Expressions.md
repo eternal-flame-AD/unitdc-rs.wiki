@@ -83,3 +83,7 @@ The following operators are defined, functionality is equivalent to `dc` unless 
 `/`
 
 `r`
+
+### Special Operators
+
+`s`: [The Unit Solver](https://github.com/eternal-flame-AD/unitdc-rs/wiki/The-Unit-Solver)
