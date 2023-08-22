@@ -50,8 +50,6 @@ Using [the unit solver](https://github.com/eternal-flame-AD/unitdc-rs/wiki/The-U
 10 (ul) 100 (uM)
 3 (ng) sp
 
-
-
 Out[1]:
 3116.000000 (ng)
 ```
