@@ -1,4 +1,6 @@
 ## Question 1
+
+
 ```
 What is the resulting concentration of 10 grams of NaCl in 10 liters of solution, expressed in uM?
 
@@ -7,6 +9,18 @@ What is the resulting concentration of 10 grams of NaCl in 10 liters of solution
 10 (l) /            # compute the molarity, in (mol)(l)-1
 (uM) p              # display the result in (uM) unit.
 
+
+Out[0]:
+17111.567420 (uM)
+```
+
+Or alternatively using [the unit solver](https://github.com/eternal-flame-AD/unitdc-rs/wiki/The-Unit-Solver)
+
+```
+10 (g)
+58.44 (Da) 
+10 (l)
+3 (uM) sp # 3 known values, output in (uM)
 
 Out[0]:
 17111.567420 (uM)
@@ -23,6 +37,19 @@ What is the mass of a 100uM 10-nt ssDNA in a 10 uL solution, expressed in nanogr
 10 (ul) 100 (uM) *                 # compute the moles of DNA in the solution
 *                                  # multiple by MW to get the mass of DNA
 (ng) p                             # display the result in (ng) unit
+
+
+Out[1]:
+3116.000000 (ng)
+```
+
+Using [the unit solver](https://github.com/eternal-flame-AD/unitdc-rs/wiki/The-Unit-Solver):
+
+```
+303.7 10 * 79 + (Da)
+10 (ul) 100 (uM)
+3 (ng) sp
+
 
 
 Out[1]:
