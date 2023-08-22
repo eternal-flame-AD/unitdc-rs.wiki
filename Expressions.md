@@ -50,6 +50,8 @@ The following units are defined automatically:
 - Length: `cm` `mm` `um` `nm`.
 - Mole: `mmol` `umol` `nmol` `pmol`.
 
+For a full list of pre-defined units, see [here](https://github.com/eternal-flame-AD/unitdc-rs/blob/main/unitdc.rc)
+
 ## Operators
 
 ### Unary operators
