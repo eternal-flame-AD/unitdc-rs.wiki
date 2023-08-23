@@ -1,4 +1,4 @@
-Expressions that are not preceded by a repl command are interpreted, computed and applied on the current stack just like _dc_, however, all tokens must be separated by at least one white space (space character or `\t`).
+Expressions that are not preceded by a repl command are interpreted, computed and applied on the current stack just like _dc_.
 
 In this mode, every token is interpreted as an operation, based on their type:
 
