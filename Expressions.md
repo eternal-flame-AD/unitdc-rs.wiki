@@ -87,6 +87,7 @@ The following operators are defined, functionality is equivalent to `dc` unless 
 ### Special Operators
 
 `s`: [The Unit Solver](https://github.com/eternal-flame-AD/unitdc-rs/wiki/The-Unit-Solver)
+`U`: Outputs a summary of the current unit system.
 
 ## Macros
 
