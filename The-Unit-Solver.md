@@ -19,3 +19,11 @@ We want to convert the electricity price of an electric vehicle to equivalent ga
 3 (mpg) sp # solve for mpg
 ```
 
+Or without defining the `mpg` unit:
+```
+@base(usd) # define usd as a base unit
+3.4 (usd) 1 (gal) / # gas price
+0.36 (usd) 1 (kWh) / # electricity price
+36 (kWh) 100 (mi) / # electricity consumption
+3 (mi) 1 (gal) / sp # solve for mpg
+```
